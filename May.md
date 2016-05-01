@@ -4,7 +4,6 @@
 * Making someone watch the movie I want to watch
 ## Exercise 2: List selfless things you can do and start doing them
 * Buy household things my roommate might want to use.
-* 
 # Machine learning
 ## Politics
 ### Prediction across states in general election
