@@ -1,4 +1,4 @@
-# Deliberate practice [Anders Ericson]
+# 1. Deliberate practice [Anders Ericson]
 ### Programming fundamentals:  
 * DP - applying knapsack and variations  
 * Quickly building graphs - when to use adjacency matrices vs lists and using hashmaps vs node classes  
@@ -7,7 +7,7 @@
 ### Data science/ Machine learning:  
 * Different stats models (bayes vs. normal, etc) maybe best to learn these as I go to have stronger references  
 
-# Selflessness exercise
+# 2. Selflessness exercise
 ## Idea: Doing almost everything out of self interest.
 ### Exercise 1: Note selfish things you are doing and do the opposite
 * Making someone watch the movie I want to watch  
@@ -15,7 +15,7 @@
 ### Exercise 2: List selfless things you can do and start doing them
 * Buy household things my roommate might want to use  
 
-# Machine learning
+# 3. Machine learning
 ## Politics
 ### Prediction across states in general election
 ### Prediction in TX for identifying best counties
