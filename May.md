@@ -1,4 +1,4 @@
-# Selfishness exercise
+# Selflessness exercise
 ## Idea: Doing almost everything out of self interest.
 ### Exercise 1: Note selfish things you are doing and do the opposite
 * Making someone watch the movie I want to watch  
