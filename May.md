@@ -2,8 +2,9 @@
 ### Programming fundamentals:  
 * DP - applying knapsack and variations  
 * Quickly building graphs - when to use adjacency matrices vs lists and using hashmaps vs node classes  
-* Permutations 
-### Programming fundamentals:  
+* Permutations  
+
+### Data science/ Machine learning:  
 * Different stats models (bayes vs. normal, etc) maybe best to learn these as I go to have stronger references  
 
 # Selflessness exercise
