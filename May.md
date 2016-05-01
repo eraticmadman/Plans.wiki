@@ -1,3 +1,9 @@
+# Deliberate practice [Anders Ericson]
+## Programming fundamentals:  
+* DP - applying knapsack and variations  
+* Quickly building graphs - when to use adjacency matrices vs lists and using hashmaps vs node classes  
+* Permutations 
+
 # Selflessness exercise
 ## Idea: Doing almost everything out of self interest.
 ### Exercise 1: Note selfish things you are doing and do the opposite
