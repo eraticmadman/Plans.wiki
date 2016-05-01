@@ -1,4 +1,6 @@
 # 1. Deliberate practice [Anders Ericson]
+* Note: email Freakonomics  
+
 ### Programming fundamentals:  
 * DP - applying knapsack and variations  
 * Quickly building graphs - when to use adjacency matrices vs lists and using hashmaps vs node classes  
