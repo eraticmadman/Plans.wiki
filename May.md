@@ -1,5 +1,6 @@
 # 1. Deliberate practice [Anders Ericson]
 * Note: email Freakonomics  
+
 > Idea is to keep pushing out of your comfort zone and never let yourself go on auto-pilot.
 > If something gets too easy and routine (i.e. writing a subroutine, maybe make a way to automate it and move on to something harder).
 
