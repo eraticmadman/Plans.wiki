@@ -1,8 +1,10 @@
 # Deliberate practice [Anders Ericson]
-## Programming fundamentals:  
+### Programming fundamentals:  
 * DP - applying knapsack and variations  
 * Quickly building graphs - when to use adjacency matrices vs lists and using hashmaps vs node classes  
 * Permutations 
+### Programming fundamentals:  
+* Different stats models (bayes vs. normal, etc) maybe best to learn these as I go to have stronger references  
 
 # Selflessness exercise
 ## Idea: Doing almost everything out of self interest.
