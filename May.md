@@ -17,7 +17,8 @@
 # 2. Selflessness exercise
 ## Idea: Doing almost everything out of self interest.
 ### Exercise 1: Note selfish things you are doing and do the opposite
-* Making someone watch the movie I want to watch  
+* Making someone watch the movie I want to watch 
+* Degrading roommate in speech. Instead say good things about him. 
 
 ### Exercise 2: List selfless things you can do and start doing them
 * Buy household things my roommate might want to use  
