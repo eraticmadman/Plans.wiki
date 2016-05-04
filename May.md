@@ -9,6 +9,9 @@
 * Quickly building graphs - when to use adjacency matrices vs lists and using hashmaps vs node classes  
 * Permutations  
 
+### Engineering:  
+* Design patterns  
+
 > * Plan: go over CF from easy to hard (3 per week plus 2 contests per month). Note the things you struggle with.
 
 ### Data science/ Machine learning:  
