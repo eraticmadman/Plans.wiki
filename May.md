@@ -18,7 +18,8 @@
 ## Idea: Doing almost everything out of self interest.
 ### Exercise 1: Note selfish things you are doing and do the opposite
 * Making someone watch the movie I want to watch 
-* Degrading roommate in speech. Instead say good things about him. 
+* Degrading rm in speech. Instead say good things about him. 
+* Saying bad things about what he's doing. Don't need to be right. Just don't say anything.
 
 ### Exercise 2: List selfless things you can do and start doing them
 * Buy household things my roommate might want to use  
@@ -27,3 +28,7 @@
 ## Politics
 ### Prediction across states in general election
 ### Prediction in TX for identifying best counties
+
+# 4. Productivity  
+## Work/Programming:  
+* Store notes on github or PDFs according to a particular pattern so that you can easily reference them using an algorithm - can start by making notebooks for Java, Python, JS, Swift, Regex, etc. What will be the stucture?
