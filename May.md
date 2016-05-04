@@ -8,7 +8,9 @@
 * DP - applying knapsack and variations  
 * Quickly building graphs - when to use adjacency matrices vs lists and using hashmaps vs node classes  
 * Permutations  
-> * Plan: go over CF from easy to hard (3 per week plus 2 contests per month). Note the things you struggle with.
+
+> * Plan: go over CF from easy to hard (3 per week plus 2 contests per month). Note the things you struggle with.  
+
 ### Engineering:  
 * Design patterns  
 
