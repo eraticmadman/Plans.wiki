@@ -13,7 +13,8 @@
 
 ### Engineering:  
 * Design patterns  
-> * Plan: write blogposts on all subjects I really don't understand (like prototypical inheritance).
+> * Plan: write blogposts on all subjects I really don't understand (like prototypical inheritance).  
+
 
 ### Data science/ Machine learning:  
 * Different stats models (bayes vs. normal, etc) maybe best to learn these as I go to have stronger references  
