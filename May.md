@@ -10,6 +10,7 @@
 * Permutations  
 
 > * Plan: go over CF from easy to hard (3 per week plus 2 contests per month). Note the things you struggle with.  
+> * Plan: write blogposts on all subjects I really don't understand (like prototypical inheritance).
 
 ### Engineering:  
 * Design patterns  
