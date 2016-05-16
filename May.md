@@ -39,3 +39,4 @@
 ## Work/Programming:  
 * Store notes on github or PDFs according to a particular pattern so that you can easily reference them using an algorithm - can start by making notebooks for Java, Python, JS, Swift, Regex, etc. What will be the stucture?
 * Automate tasks that you keep having to do or keep having to re-learn a la [howtocenterincss.com](http://howtocenterincss.com)
+** Idea: automate test seeds (mock, none, type, etc.)
