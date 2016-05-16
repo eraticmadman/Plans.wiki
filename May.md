@@ -13,6 +13,7 @@
 
 ### Engineering:  
 * Design patterns  
+
 > * Plan: write blogposts on all subjects I really don't understand (like prototypical inheritance).  
 
 
